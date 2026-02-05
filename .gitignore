@@ -1,0 +1,4 @@
+__pycache__/
+.env
+*.log
+chroma_db_*/
